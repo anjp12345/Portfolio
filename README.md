@@ -13,13 +13,10 @@ Alternatively, any public repository name works, with a URL such as `https://YOU
 
 ## Customize
 
-- Replace the placeholder profile image by adding your real photo as `assets/profile.jpg`.
-- Add your current resume PDF as `assets/resume.pdf`.
-- Edit `index.html` to revise your bio, skills, project cards, and experience.
-- Edit the individual files in `projects/` with your project writeups.
-- Add CAD screenshots, diagrams, and photos in `assets/`, then insert them with `<img src="../assets/filename.png" alt="Description">` on project pages.
-- To include calculation PDFs, put them in `assets/` and link them from a project page. Ensure you have permission to publish any course or team material.
-- The project card images are CSS placeholders; replace each `.thumb` element with your own project image when available.
+- Replace `assets/profile.jpg` and `assets/resume.pdf` to update your headshot and résumé.
+- In `index.html`, update the bio and add verified experience with your role, dates, responsibilities, and outcomes.
+- In `projects/`, expand the overviews with your individual contributions, design decisions, testing methods, and measured results.
+- Put project photos, CAD screenshots, diagrams, and PDFs in `assets/`. The project card graphics are illustrative and can be replaced with your own images.
 
 ## Before applying
 
