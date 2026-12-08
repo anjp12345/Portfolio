@@ -2,6 +2,8 @@
 
 A static, mobile-friendly engineering portfolio built with HTML and CSS. No paid hosting, build process, or JavaScript framework required.
 
+**Live portfolio:** [Open Angel Perez's portfolio](https://anjp12345.github.io/Portfolio/)
+
 ## GitHub Pages
 
 The site lives in the root of this repository. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`. GitHub Pages publishes updates when changes land on `main`.
