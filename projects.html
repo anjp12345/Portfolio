@@ -13,7 +13,6 @@
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><span class="mark" aria-hidden="true">AP</span> Angel Perez</a>
       <nav aria-label="Main navigation">
-        <a href="about.html">About</a>
         <a href="experience.html">Experience</a>
         <a href="projects.html" aria-current="page">Projects</a>
         <a href="resume.html">Resume</a>
@@ -21,42 +20,107 @@
     </div>
   </header>
   <main id="main">
-    <header class="hero">
-      <div class="wrap page-intro">
-        <h1>Projects</h1>
-        <p class="lead">Selected work in mechanism design, robotics, and mechanical testing.</p>
-      </div>
+    <header class="projects-intro">
+      <h1>Projects</h1>
+      <p class="lead">Selected work in mechanical design, kinematics, and fabrication.</p>
     </header>
-    <section class="wrap section project-list" aria-label="Selected projects">
-      <div class="cards">
-        <a class="project" href="projects/walking-mechanism.html">
-          <div class="thumb walking" aria-hidden="true"><i></i><i></i><i></i></div>
-          <div class="cardbody">
-            <p class="eyebrow">Mechanism design</p>
-            <h3>Walking Mechanism</h3>
-            <p>Klann linkage, chassis design, and fabrication.</p>
-            <span class="card-link">View project</span>
-          </div>
+    <section class="wrap project-showcase" aria-label="Selected projects">
+      <article class="project-entry">
+        <header class="project-heading">
+          <p class="eyebrow">Linkage system</p>
+          <h2>Howl's Moving Castle</h2>
+          <p>A team project centered on the linkage system for Howl's Moving Castle.</p>
+        </header>
+        <section class="project-section project-topics">
+          <h3>Engineering components</h3>
+          <p>Linkage design, power transmission, and dynamics of rigid bodies.</p>
+        </section>
+        <a class="project-site-card" href="https://sites.google.com/g.hmc.edu/castle-team-website/home" target="_blank" rel="noopener">
+          <span class="project-site-label">Team project website</span>
+          <span class="project-site-title">Explore Howl's Moving Castle</span>
+          <span class="project-site-copy">Visit the team site to learn more about the project.</span>
+          <span class="project-site-action">Visit project site <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="project" href="projects/underwater-robot.html">
-          <div class="thumb robot" aria-hidden="true"><i></i><i></i><i></i></div>
-          <div class="cardbody">
-            <p class="eyebrow">Robotics</p>
-            <h3>Underwater Robot</h3>
-            <p>Buoyancy calculations, sensors, and experimental testing.</p>
-            <span class="card-link">View project</span>
+      </article>
+
+      <article class="project-entry">
+        <header class="project-heading">
+          <p class="eyebrow">Kinematic sculpture</p>
+          <h2>Figure Skating Animal</h2>
+          <p>A mechanical design project exploring power transmission, machine components, and a planetary gear system.</p>
+        </header>
+        <section class="project-section calculations-section" aria-labelledby="kinematic-calculations">
+          <div class="calculation-intro">
+            <h3 id="kinematic-calculations">Power transmission calculations</h3>
+            <p class="calculation-lead">The analysis follows motion from the hand crank through the timing-belt stages to the output shaft, then considers how belt efficiency affects delivered power and torque.</p>
           </div>
-        </a>
-        <a class="project" href="projects/clamping-mechanism.html">
-          <div class="thumb cam" aria-hidden="true"><i></i><i></i><i></i></div>
-          <div class="cardbody">
-            <p class="eyebrow">Product design</p>
-            <h3>Cylinder Cam Clamping Mechanism</h3>
-            <p>Rotary-to-linear motion for controlled clamping.</p>
-            <span class="card-link">View project</span>
+          <div class="calculation-assumptions" aria-label="Calculation assumptions">
+            <span><strong>Crank input:</strong> 30 rpm target</span>
+            <span><strong>Belt efficiency:</strong> approximately 95% per stage</span>
           </div>
-        </a>
-      </div>
+          <ol class="calculation-grid">
+            <li class="calculation-card">
+              <h4>1. Crank to drive pulley</h4>
+              <p>The crank and large pulley rotate together. The pulley radius and angular speed set the belt's linear speed.</p>
+              <span class="calculation-equation">ω<sub>large</sub> = ω<sub>crank</sub><br>v<sub>belt</sub> = r<sub>large</sub>ω<sub>large</sub></span>
+            </li>
+            <li class="calculation-card">
+              <h4>2. Belt to output shaft</h4>
+              <p>Assuming no belt slip, the belt speed determines the small pulley and shaft speed from their radius.</p>
+              <span class="calculation-equation">ω<sub>small</sub> = v<sub>belt</sub> / r<sub>small</sub></span>
+            </li>
+            <li class="calculation-card">
+              <h4>3. Account for transmission losses</h4>
+              <p>Estimated belt efficiency is applied to transmitted power; output torque follows from output power and shaft speed.</p>
+              <span class="calculation-equation">P<sub>out</sub> = ηP<sub>in</sub><br>T<sub>out</sub> = P<sub>out</sub> / ω<sub>out</sub></span>
+            </li>
+          </ol>
+          <p class="calculation-note">These are preliminary design calculations based on target speed, pulley dimensions, and assumed belt efficiency—not measured performance.</p>
+          <div class="document-card calculation-source">
+            <div class="document-badge" aria-hidden="true">PDF</div>
+            <div class="document-copy">
+              <h4>Full calculation notes</h4>
+              <p>Review the original four-page analysis, including pulley-speed work and belt-load free-body diagrams.</p>
+            </div>
+            <div class="document-actions">
+              <a class="btn" href="assets/kinematic-sculpture-analysis.pdf" target="_blank" rel="noopener">Open calculations</a>
+              <a class="document-download" href="assets/kinematic-sculpture-analysis.pdf" download>Download PDF</a>
+            </div>
+          </div>
+        </section>
+        <section class="project-section">
+          <h3>Complete assembly</h3>
+          <div class="project-gallery">
+            <figure>
+              <img src="assets/figure-skating-animal-upper.png" alt="Upper perspective view of the complete Figure Skating Animal assembly, showing the planetary gears inside the housing.">
+              <figcaption>Complete assembly — upper perspective</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/figure-skating-animal-lower.png" alt="Lower perspective view of the complete Figure Skating Animal assembly, showing the underside and belt drive.">
+              <figcaption>Complete assembly — lower perspective</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="project-section">
+          <h3>Exploded assembly</h3>
+          <div class="document-card">
+            <div class="document-badge" aria-hidden="true">PDF</div>
+            <div class="document-copy">
+              <h4>Exploded assembly drawing</h4>
+              <p>One-page assembly view with item callouts and a parts list.</p>
+            </div>
+            <div class="document-actions">
+              <a class="btn" href="assets/figure-skating-animal-exploded-view.pdf" target="_blank" rel="noopener">Open drawing</a>
+              <a class="document-download" href="assets/figure-skating-animal-exploded-view.pdf" download>Download PDF</a>
+            </div>
+          </div>
+        </section>
+        <section class="project-section project-topics">
+          <h3>Engineering components</h3>
+          <p>Mechanical design, power transmission calculations, machine components, and a planetary gear system.</p>
+        </section>
+      </article>
+
     </section>
   </main>
   <footer class="wrap footer"><span>Angel Perez</span><a href="index.html">Home</a></footer>
