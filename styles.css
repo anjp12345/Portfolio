@@ -139,6 +139,10 @@ nav a[aria-current] { color: var(--accent); text-decoration: underline; text-und
 .design-alternative-gallery .prototype-figure img { background: white; }
 .design-alternative-gallery figcaption { justify-content: flex-start; padding: 8px 10px; color: var(--muted); font-size: .8rem; font-weight: 500; }
 .design-alternative-gallery .prototype-figure { grid-column: 1 / -1; }
+.design-evaluation { margin-top: 20px; padding: 18px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 9px; background: var(--soft); }
+.design-evaluation h3 { margin: 0 0 10px; font-size: 1.15rem; }
+.design-evaluation p { color: var(--muted); }
+.design-evaluation p + p { margin-top: 10px; }
 @media (max-width: 730px) {
   .design-alternatives-grid { grid-template-columns: 1fr; }
   .design-alternative-gallery { flex: initial; grid-template-columns: 1fr; grid-template-rows: none; }
